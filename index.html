@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Registration Form</title>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h2>Registration Form</h2>
+
+      <form id="myForm">
+        <label>Full Name:</label>
+        <input type="text" id="name" placeholder="Enter your name" />
+
+        <label>Email:</label>
+        <input type="email" id="email" placeholder="Enter your email" />
+
+        <label>Password:</label>
+        <input type="password" id="password" placeholder="Enter password" />
+
+        <label>Gender:</label>
+        <div class="gender">
+          <input type="radio" name="gender" /> Male
+          <input type="radio" name="gender" /> Female
+        </div>
+
+        <label>Skills:</label>
+        <div class="skills">
+          <input type="checkbox" /> HTML <input type="checkbox" /> CSS
+          <input type="checkbox" /> JavaScript
+        </div>
+
+        <label>City:</label>
+        <select>
+          <option>Pune</option>
+          <option>Mumbai</option>
+          <option>Delhi</option>
+        </select>
+
+        <label>Message:</label>
+        <textarea rows="4"></textarea>
+
+        <button type="submit">Submit</button>
+      </form>
+    </div>
+
+    <!-- External JS -->
+    <script src="script.js"></script>
+  </body>
+</html>
